@@ -1,0 +1,30 @@
+# Dependencies and build output
+node_modules/
+build/
+dist/
+dev-dist/
+coverage/
+
+# Settings with secrets: commit .env.example only
+.env*
+!.env.example
+
+# User uploads (prescriptions, IDs, permits): private, never commit
+uploads/
+
+# Database certificates and keys
+*.crt
+*.pem
+*.key
+
+# Tool and OS files
+.aistudio/
+.DS_Store
+Thumbs.db
+*.log
+
+# Test output
+tests/e2e/last-results.json
+
+# Alternate lockfile (this project uses npm / package-lock.json)
+bun.lock

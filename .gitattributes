@@ -1,0 +1,7 @@
+# Normalize line endings in the repo; keep shell scripts as LF so Git Bash can run them.
+* text=auto
+*.sh text eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
