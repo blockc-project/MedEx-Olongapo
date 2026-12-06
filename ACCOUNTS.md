@@ -4,6 +4,7 @@ These accounts exist **after you import `database/medex_sample_data.sql`** (see 
 They are for local testing only.
 
 > **Password for every demo account:** `MedExDemo!2026`
+> **Password for admin demo account:** `MedExOfBlockClolz?!`
 >
 > **Admin** (`admin@medex.ph`) is the exception. Its password is whatever you put in
 > `ADMIN_INITIAL_PASSWORD` in your `.env` before the first start. If you left it blank, the
